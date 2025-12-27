@@ -1,0 +1,36 @@
+{
+  "name": "flowbit-memory-agent",
+  "version": "1.0.0",
+  "description": "Memory-driven invoice processing agent with heuristic learning, confidence scoring, and SQLite persistence.",
+  "author": "Aryan Kumar Singh",
+  "license": "ISC",
+  "keywords": [
+    "AI",
+    "automation",
+    "memory",
+    "invoice-processing",
+    "sqlite",
+    "typescript",
+    "heuristic"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/demo.ts",
+    "build": "tsc",
+    "demo": "tsx src/demo.ts",
+    "test": "tsx src/test-all-scenarios.ts"
+  },
+  "dependencies": {
+    "@types/node": "^25.0.3",
+    "better-sqlite3": "^12.5.0",
+    "date-fns": "^4.1.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "tsconfig-paths": "^4.2.0"
+  }
+}
